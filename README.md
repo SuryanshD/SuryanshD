@@ -1,4 +1,4 @@
-[![Suryansh Deoli, full-stack AI engineer in Bengaluru, India. I take AI products from zero to production. Python, FastAPI, TypeScript, Next.js, Gemini, Claude, RAG, embeddings, agent pipelines, PostgreSQL, pgvector, Redis, Docker, Jenkins, GCP, AWS, IAM, SSO, JWT, HMAC.](assets/banner.png)](https://suryanshd.github.io)
+[![Suryansh Deoli, full-stack AI engineer in Bengaluru, India. I take AI products from zero to production. Python, FastAPI, TypeScript, Next.js, Gemini, Claude, RAG, embeddings, agent pipelines, PostgreSQL, pgvector, Redis, Docker, Jenkins, GCP, AWS, IAM, SSO.](assets/banner.png)](https://suryanshd.github.io)
 
 Full-stack AI engineer. I'm a software engineer at InMobi, where I take products from zero to
 production: the data model, the backend, the interface and the rollout.
@@ -6,9 +6,9 @@ production: the data model, the backend, the interface and the rollout.
 Most of what I build is applied AI with real constraints attached: someone else's policy, someone
 else's page, someone else's budget. Some of the work:
 
-- **An internal revenue-operations platform**, owned end to end and live ten weeks ahead of plan.
-- **Identity for a multi-tenant AI platform**: role-based access, SSO and JWT, later extended into
-  one sign-in across a suite of products.
+- **An internal revenue-operations platform**, owned end to end: a spreadsheet workflow rebuilt as one auditable system.
+- **Identity and access for a multi-tenant AI platform**, later extended into one sign-in across a
+  suite of products.
 - **LLMs in production on a live approval path**: a compliance proxy where the model clears
   campaigns before their traffic goes out, and people rule on the rest.
 - **An AI traffic-quality layer** and **a tamper-evident audit system**.
@@ -41,7 +41,7 @@ an ML recommender) and [FastAPI-server-for-RAG](https://github.com/SuryanshD/Fas
 ### What I work with
 
 Python and FastAPI · TypeScript, Next.js, React · Gemini, Claude, Imagen · RAG, embeddings, guardrails
-· PostgreSQL, AlloyDB, pgvector · Redis · Docker, Jenkins, Helm · GCP and AWS · IAM, SSO, JWT, HMAC
+· PostgreSQL, AlloyDB, pgvector · Redis · Docker, Jenkins, Helm · GCP and AWS · IAM, SSO
 
 ### Elsewhere
 
