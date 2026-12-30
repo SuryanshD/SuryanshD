@@ -1,4 +1,4 @@
-[![Suryansh Deoli, full-stack AI engineer in Bengaluru, India. I take AI products from zero to production. Python, FastAPI, TypeScript, Next.js, Gemini, Claude, RAG, embeddings, agent pipelines, PostgreSQL, pgvector, Redis, Docker, Jenkins, GCP, AWS, IAM, SSO.](assets/banner.png)](https://suryanshd.github.io)
+[![Suryansh Deoli, full-stack AI engineer in Bengaluru, India. I take AI products from zero to production. Python, FastAPI, TypeScript, Next.js, Gemini, Claude, RAG, embeddings, agent pipelines, PostgreSQL, pgvector, Redis, Docker, Jenkins, GCP, AWS, IAM, SSO, JWT, HMAC.](assets/banner.png)](https://suryanshd.github.io)
 
 Full-stack AI engineer at InMobi. I take AI products from zero to production, and most of them run
 inside constraints I don't control: someone else's policy, someone else's page, someone else's budget.
@@ -52,7 +52,7 @@ guessing: a confidently wrong number on a medical claim is worse than an empty o
 - **Frontend:** TypeScript, Next.js, React
 - **AI:** Gemini, Claude, Imagen · RAG, embeddings, guardrails, agent pipelines
 - **Data:** PostgreSQL, AlloyDB, pgvector, Redis
-- **Infrastructure:** Docker, Jenkins, Helm · GCP, AWS · IAM, SSO
+- **Infrastructure:** Docker, Jenkins, Helm · GCP, AWS · IAM, SSO, JWT, HMAC
 
 ### Elsewhere
 
