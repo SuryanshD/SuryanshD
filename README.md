@@ -13,7 +13,7 @@ inside constraints I don't control: someone else's policy, someone else's page, 
   goes live, and people decide the cases it can't.
 - **An AI traffic-quality layer** that flags fraudulent and low-quality traffic.
 - **A tamper-evident audit system**, so a record of who changed what can't be quietly altered.
-- **An internal revenue-operations platform**, owned end to end: a spreadsheet workflow rebuilt as
+- **A revenue-operations platform for InMobi's business and finance teams**, as its founding engineer, owned end to end: a spreadsheet workflow rebuilt as
   one auditable system.
 
 I work on a small team: I review my teammates' code, help newer engineers get productive, and work
